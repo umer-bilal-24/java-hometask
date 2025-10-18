@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <h1>Event Listner </h1>
+    <button id="btn">Click here</button>
+    <p id="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro doloremque vero sapiente? Quae quia
+        magni
+        voluptates pariatur rerum quasi labore numquam nisi tempora ipsam quod id magnam, consectetur eaque quaerat.</p>
+    <h2>Headding 2</h2>
+
+    <input type="text" name="fname" id="idea"><br>
+    <p id="copy">this is only text </p>
+
+    <input type="text" name="" id="intt" placeholder="write anything">
+
+    <script>
+
+          const btnRef = document.querySelector("#btn");
+        btnRef.addEventListener("click", () => {                //for dd click & click
+            alert("Someone click")
+        });
+
+        const paraRef = document.querySelector("#para")
+        paraRef.addEventListener("mouseover", (e) => {    //For mouseover & mouse out
+            alert("someone not want to read")
+        });
+
+        const ideaRef = document.querySelector("#idea")
+        ideaRef.addEventListener("focus", (e) => {
+            alert("someone focus here")
+        });
+
+       const copyRef = document.querySelector("#copy")   //for copy cut and paste
+        copyRef.addEventListener("copy", (e) => {
+            alert("someone want to copy your text")
+        });
+
+         const inttRef = document.querySelector("#intt")
+        inttRef.addEventListener("keydown", (e) => {      //for keyup & keydown
+            console.log("You type something")
+        });
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Check Whether Of Cities</h1>
+    <form id="whether">
+        <label for="city">city :</label>
+        <input type="text" name="" id="city"><br><br>
+        <button type="submit">click</button>
+    </form>
+    
+    <div id="result"></div>
+
+    <script>
+        const formRef = document.querySelector("#whether");
+        formRef.addEventListener("submit",(e)=>{
+        e.preventDefault();
+        const resultRef=document.querySelector("#result");
+        resultRef.textContent="today lahore whther is 38 degree";
+      
+        })
+    </script>
+
+</body>
+</html>
